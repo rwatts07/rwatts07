@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ryan Watts
 
-<!--
-**rwatts07/rwatts07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DeFi-focused software engineer and technical lead with ~15 years of experience building production systems.
 
-Here are some ideas to get you started:
+Most recently at Thesis/Mezo, where I led engineering work across lending, stablecoins, Solidity protocol architecture, smart-contract security, Morpho integrations, and DeFi mechanism design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of interest
+
+- DeFi lending and stablecoins
+- Protocol architecture and mechanism design
+- Derivatives, market structure, and risk
+- Smart-contract security and production reliability
+- Technical leadership and engineering strategy
+
+### Technologies
+
+Solidity · TypeScript · Foundry · Hardhat · viem · ethers.js · Scala · Clojure · AWS
+
+[LinkedIn](https://www.linkedin.com/in/ryanwatts89)
